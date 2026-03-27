@@ -9,3 +9,20 @@ class CalculatorTestCase(TestCase):
         self.assertEqual(calc.add(2, 3), 5)
 
     # TODO(aluno): adicionar testes para subtract, multiply e divide.
+    
+    def test_subt(self):
+        calc = Calculator()
+        self.assertEqual(calc.subtract(5, 3), 2)
+
+    def test_multiply(self):
+        calc = Calculator()
+        self.assertEqual(calc.multiply(2, 3), 6)
+
+    def test_divide(self):
+        calc = Calculator()
+        self.assertEqual(calc.divide(6, 2), 3)
+
+        def test_divisão_por_zero(self):
+            calc = Calculator()
+            with self.assertRaises(ValueError):
+                calc.divide(6, 0)
